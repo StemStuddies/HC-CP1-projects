@@ -6,7 +6,9 @@ ROWS = 8
 COLS = 8
 CELL = 40            # size of each square in pixels
 WALL_CHANCE = 0.35   # chance an extra cell becomes a wall
-
+cells = [
+    ["n","n","n","n","n","n","n","n"],
+]
 
 def setup_screen():
     """Create the screen and the drawing turtle, and return them."""
