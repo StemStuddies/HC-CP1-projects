@@ -6,18 +6,21 @@ ROWS = 8
 COLS = 8
 CELL = 40            # size of each square in pixels
 WALL_CHANCE = 0.35   # chance an extra cell becomes a wall
-cells = [
-    ["n","n","n","n","n","n","n","n"],
-]
+grid = []
+for row in range(0,ROWS):
+    grid.append([])
+    for col in range(0,COLS):
+        grid[row].append("n") 
 
-def setup_screen():
+def setup_screen(grid):
     """Create the screen and the drawing turtle, and return them."""
-    pass
+    screen = turtle.screen()
+    return screen
 
 
 def carve_path(grid):
     """Mark a path of 0s from the top-left to the bottom-right."""
-    pass
+    grid[][]
 
 
 def generate_maze():
@@ -44,3 +47,4 @@ def main():
 
 
 main()
+
