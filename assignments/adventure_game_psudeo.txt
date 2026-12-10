@@ -1,0 +1,36 @@
+hunter card final
+KEY
+ALL CAPS keyword
+one cap varible
+
+DECLARE Player to be a dictionary with
+    Hp set it to be 10
+    Stamina set this to also be 10
+    Strength to be 1 
+    Events to be an empty list
+DECLARE Inventory to be a list, the list will be empty
+
+DEFINE the function Combat with the parameters Playerr,Inv,Monhp
+	WHILE True 
+		DECLARE Options to be a list of attack, dodge, run 
+		IF inv has a dynomite
+			ADD dynamite to the Options
+		DISPLAY current playerr stats
+		DISPLAY options
+		
+		INPUT from user to be do (input can only be one of the options)
+			IF Do is equal to attack then
+				playerr 
+
+
+
+DEFINE the function Room1 with the parameters Playerr
+	DECLARE Do to be 
+	DISPLAY you're outside the mines. You can either go into the mines or go forward. But you must find the steampunk dude.
+	DISPLAY you can go into the mines: 1 or you can go forward: 2
+	INPUT from user will be set to Do
+	IF Do is mine or 1 
+		RETURN 2, Playerr
+	IF  Do is forward or 2
+        RETURN 5, Playerr
+    
