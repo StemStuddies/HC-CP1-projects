@@ -1,7 +1,7 @@
 hunter card final
 KEY
 ALL CAPS keyword
-one cap varible
+One cap varible
 
 DECLARE Player to be a dictionary with
     Hp set it to be 10
@@ -25,7 +25,7 @@ DEFINE the function Combat with the parameters Playerr,Inv,Monhp
 
 
 DEFINE the function Room1 with the parameters Playerr
-	DECLARE Do to be 
+	DECLARE Do to be a empty string
 	DISPLAY you're outside the mines. You can either go into the mines or go forward. But you must find the steampunk dude.
 	DISPLAY you can go into the mines: 1 or you can go forward: 2
 	INPUT from user will be set to Do
@@ -34,3 +34,19 @@ DEFINE the function Room1 with the parameters Playerr
 	IF  Do is forward or 2
         RETURN 5, Playerr
     
+DEFINE the function Room2 with the parameters Playerr
+	DECLARE Do to be an empty string
+	DISPLAY you are in the mineshaft now. theres diffrent paths you can go back: 1 right: 2 left: 3
+	INPUT from user will be set to Do
+	IF Do is 1 
+		RETURN 1, Playerr
+	IF Do is 2
+		RETRUN 4, Playerr
+	IF Do is 3
+		RETURN 3, Playerr
+
+DEFINE the function Room3 with the parameters Playerr
+	DECLARE Do to be empty string
+	DISPLAY there is a derailed minecart. with something inside you can go back: 1 investigate in the minecart: 2 
+	INPUT from user will be set to Do
+	
