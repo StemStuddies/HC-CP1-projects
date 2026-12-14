@@ -50,3 +50,4 @@ DEFINE the function Room3 with the parameters Playerr
 	DISPLAY there is a derailed minecart. with something inside you can go back: 1 investigate in the minecart: 2 
 	INPUT from user will be set to Do
 	
+	
